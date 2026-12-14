@@ -1,0 +1,272 @@
+Project: Example House
+Address: 123 Example Street, Example City, Missouri 65301, United States
+MJ8 Report
+
+
+
+                                           OUTDOOR DESIGN CONDITIONS
+                                                    Weather station: Moberly
+
+Summer Outdoor F:            94      Summer Indoor F:              75            Design Grains:               31        Daily Range:               Medium
+Winter Outdoor F:            3       Winter Indoor F:              70            Cooling RH:                  50        Elevation (Ft):             867
+
+                                     Infiltration: Method: Leakage category · Leakage: Semi-Loose
+
+
+                                            LOAD CALCULATION TOTALS
+                                                  HVAC System: New System
+
+Heated square footage:             1,309     Cooled square footage:                   1,309             Exposed wall area (ft²):                   905
+Heated volume (above grade        10,472     Cooled volume (above grade               10,472            SHR (equipment):                       0.918
+ft³):                                        ft³):
+Heating BTUh:                     52,330     Cooling BTUh:                            26,947            Sensible cooling:                     24,728
+Heating BTU/ft²:                   40.0      Cooling BTU/ft²:                          20.6             Latent cooling:                        2,219
+Cooling Airflow (CFM):             1,307     Heating Airflow (CFM):                    996              Heating Type:                              Gas
+
+
+
+
+
+ZONING MAP – Level 1
+                                                                          System: New System
+Zones on this level
+    Zone 1
+
+Zone               Room                                             Area (ft²)       Heating (BTU/h)              Cooling (BTU/h)               Heating CFM               Cooling CFM
+                   1/2 Bath                                                22                         1,952                      1,050                         40                  54
+                   Bathroom                                                80                         2,376                      1,138                         49                  58
+                   Bedroom 1                                             131                          3,923                      1,621                         81                  83
+                   Bedroom 2                                             225                          9,413                      3,794                        194                 190
+                   kitchen                                               250                          6,538                      5,476                        135                 268
+                   laundryRoom                                           126                          6,289                      3,282                        130                 168
+                   livingRoom                                            283                          8,995                      5,549                        186                 292
+                   Master Bedroom                                        193                          8,731                      3,879                        180                 195
+
+                   Total                                               1,309                      48,216                        25,789                        995               1,308
+
+
+
+
+                                                                                  Page 8 of 12
+                                   INDIVIDUAL ROOM ANALYSIS
+
+laundryRoom - Level: Level 1
+
+Window & Skylight Cooling Loads
+AED Graph - Mid Summer                                AED Graph - October
+
+    250                                                   80
+
+
+    200
+                                                          60
+
+    150
+                                                          40
+    100
+
+                                                          20
+    50
+
+
+    0                                                     0
+          8        11         14     17   20                   8         11            14   17   20
+
+
+Average Cooling Load: 156 BTU/h                       Average Cooling Load: 40 BTU/h
+
+
+
+kitchen - Level: Level 1
+
+Window & Skylight Cooling Loads
+AED Graph - Mid Summer                                AED Graph - October
+
+    250                                                   80
+
+
+    200
+                                                          60
+
+    150
+                                                          40
+    100
+
+                                                          20
+    50
+
+
+    0                                                     0
+          8        11         14     17   20                   8         11            14   17   20
+
+
+Average Cooling Load: 156 BTU/h                       Average Cooling Load: 40 BTU/h
+
+
+
+
+                                               Page 9 of 12
+Master Bedroom - Level: Level 1
+
+Window & Skylight Cooling Loads
+AED Graph - Mid Summer                               AED Graph - October
+
+    1,500                                                 2,000
+
+
+                                                          1,500
+    1,000
+
+                                                          1,000
+
+    500
+                                                          500
+
+
+    0                                                     0
+            8      11         14    17   20                       8     11         14   17   20
+
+
+Average Cooling Load: 1,005 BTU/h                    Average Cooling Load: 929 BTU/h
+
+
+
+Bedroom 2 - Level: Level 1
+
+Window & Skylight Cooling Loads
+AED Graph - Mid Summer                               AED Graph - October
+
+    1,250                                                 500
+
+
+    1,000                                                 400
+
+
+    750                                                   300
+
+
+    500                                                   200
+
+
+    250                                                   100
+
+
+    0                                                     0
+            8      11         14    17   20                       8     11         14   17   20
+
+
+Average Cooling Load: 787 BTU/h                      Average Cooling Load: 309 BTU/h
+
+
+
+1/2 Bath - Level: Level 1
+
+Window & Skylight Cooling Loads
+AED Graph - Mid Summer                               AED Graph - October
+
+    600                                                   500
+
+
+                                                          400
+
+    400
+                                                          300
+
+
+                                                          200
+    200
+
+                                                          100
+
+
+    0                                                     0
+            8      11         14    17   20                       8     11         14   17   20
+
+
+Average Cooling Load: 311 BTU/h                      Average Cooling Load: 179 BTU/h
+
+
+
+
+                                              Page 10 of 12
+livingRoom - Level: Level 1
+
+Window & Skylight Cooling Loads
+AED Graph - Mid Summer                              AED Graph - October
+
+    1,500                                                2,500
+
+
+                                                         2,000
+
+    1,000
+                                                         1,500
+
+
+                                                         1,000
+    500
+
+                                                         500
+
+
+    0                                                    0
+            8      11         14   17   20                       8     11         14    17   20
+
+
+Average Cooling Load: 951 BTU/h                     Average Cooling Load: 1,090 BTU/h
+
+
+
+Bedroom 1 - Level: Level 1
+
+Window & Skylight Cooling Loads
+AED Graph - Mid Summer                              AED Graph - October
+
+    600                                                  200
+
+
+                                                         150
+    400
+
+                                                         100
+
+    200
+                                                         50
+
+
+    0                                                    0
+            8      11         14   17   20                       8     11         14    17   20
+
+
+Average Cooling Load: 416 BTU/h                     Average Cooling Load: 106 BTU/h
+
+
+
+Bathroom - Level: Level 1
+
+Window & Skylight Cooling Loads
+AED Graph - Mid Summer                              AED Graph - October
+
+    400                                                  600
+
+
+    300
+                                                         400
+
+    200
+
+                                                         200
+    100
+
+
+    0                                                    0
+            8      11         14   17   20                       8     11         14    17   20
+
+
+Average Cooling Load: 238 BTU/h                     Average Cooling Load: 272 BTU/h
+
+
+
+
+                                             Page 11 of 12
+                                                    
