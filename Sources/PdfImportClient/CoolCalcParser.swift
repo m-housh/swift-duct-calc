@@ -2,8 +2,8 @@ import Foundation
 import ManualDCore
 import Parsing
 
-/// Parser for Cool Calc MJ8 Individual Room Analysis and Room Detail exports.
-/// Both layouts report total cooling in their per-room load fields.
+/// Parser for Cool Calc MJ8 Individual Room Analysis, Room Detail, and zoning table exports.
+/// These layouts report total cooling in their per-room load fields.
 enum CoolCalcParser {
   static func parseProject(_ text: String) throws -> Project.PDFImport {
     let loads = try parse(text)
@@ -14,7 +14,7 @@ enum CoolCalcParser {
     }
     // Only use the cover page, avoiding repeated headers or contractor addresses later on.
     let cover = text.components(separatedBy: "\u{000C}")[0]
-    let namePattern = try NSRegularExpression(pattern: #"(?m)^[ \t]*Project Name:[ \t]*(.+)$"#)
+    let namePattern = try NSRegularExpression(pattern: #"(?m)^[ \t]*Project(?: Name)?:[ \t]*(.+)$"#)
     let addressPattern = try NSRegularExpression(pattern: #"(?m)^[ \t]*Address:[ \t]*(.+)$"#)
     guard
       let name = captures(namePattern, in: cover)?.first?.trimmingCharacters(
@@ -53,6 +53,7 @@ enum CoolCalcParser {
   }
 
   static func parse(_ text: String) throws -> Room.LoadImport {
+    if text.contains("ZONING MAP") { return try ZoningMapParser.parse(text) }
     if text.contains("ROOM DETAIL") { return try RoomDetailParser.parse(text) }
     let heading = "INDIVIDUAL ROOM ANALYSIS"
     let sections = text.components(separatedBy: heading)
